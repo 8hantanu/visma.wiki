@@ -1,4 +1,4 @@
-# visma - VISual Math
+## visma - VISual Math
 
 ### Home
 ### Getting started
